@@ -1,4 +1,4 @@
-# FastAPI Project Template
+# FaceFit
 
 # 환경설정
 ## Windows 환경 설정
